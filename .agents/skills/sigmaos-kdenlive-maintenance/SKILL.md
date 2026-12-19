@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kdenlive-maintenance
-description: Maintain SigmaOS-kdenlive (sigmaos): Kdenlive video editor launcher.
+description: "Maintain SigmaOS-kdenlive (sigmaos): Kdenlive video editor launcher."
 ---
 
 # SigmaOS-kdenlive Maintenance & Parity Skill
