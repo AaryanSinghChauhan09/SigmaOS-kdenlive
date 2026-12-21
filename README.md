@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `kdenlive_launcher`
 
+## CLI
+
+```
+sigmaos-kdenlive — SigmaOS Kdenlive video editor launcher
+
+Usage: sigmaos-kdenlive [app-args...]
+
+Candidates (first available wins): kdenlive
+Set SIGMAOS_KDENLIVE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
