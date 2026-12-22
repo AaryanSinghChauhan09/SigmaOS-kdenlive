@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  kdenlive_launcher
+- Provides:  `kdenlive_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
