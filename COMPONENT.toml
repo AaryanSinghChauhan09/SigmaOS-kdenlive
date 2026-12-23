@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kdenlive"
+name = "SigmaOS-kdenlive"
 kind = "cli_tool"
 version = "0.1.0"
 format = "source"
