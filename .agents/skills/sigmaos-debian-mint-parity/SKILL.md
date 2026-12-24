@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-kdenlive (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-kdenlive (sigmaos, Shell).
 ---
 
 # SigmaOS-kdenlive — Debian & Linux Mint Parity Skill
